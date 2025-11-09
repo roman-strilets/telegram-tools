@@ -1,0 +1,31 @@
+{
+  "name": "telegram-tools",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "get-session": "ts-node src/getSession.ts",
+    "get-chats": "ts-node src/getChats.ts",
+    "get-messages": "ts-node src/getMessages.ts",
+    "clean-messages": "ts-node src/cleanMessages.ts"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/roman-strilets/telegram-tools.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/roman-strilets/telegram-tools/issues"
+  },
+  "homepage": "https://github.com/roman-strilets/telegram-tools#readme",
+  "devDependencies": {
+    "@types/node": "^24.10.0",
+    "dotenv": "^17.2.3",
+    "telegram": "^2.26.22",
+    "ts-node": "^10.9.2",
+    "typescript": "^5.9.3"
+  }
+}
